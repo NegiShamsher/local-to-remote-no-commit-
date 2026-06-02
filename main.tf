@@ -1,0 +1,2 @@
+To start with local to remote state migration, we need to first create a remote backend configuration in our Terraform code. This will allow us to specify where we want to store our Terraform state file remotely. Below is an example of how to configure a remote backend using Amazon S3
+# terraform {}
